@@ -1,0 +1,21 @@
+{
+  "createdWith": "OperaIQ",
+  "stack": "fastapi",
+  "language": "python",
+  "framework": "FastAPI",
+  "design": {
+    "theme": "light",
+    "fonts": {
+      "heading": "Open Sans",
+      "body": "Open Sans"
+    },
+    "colors": {
+      "primary": "#15803d",
+      "background": "#f7faf7",
+      "text": "#14281d",
+      "accent": "#ca8a04",
+      "surface": "#e8f1ea"
+    },
+    "radius": "medium"
+  }
+}
